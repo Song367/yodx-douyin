@@ -27,7 +27,7 @@ function validLabel(value, max) {
   );
 }
 
-// Keep the build scoped to this publisher and the supported 抖音 contract.
+// Keep the build scoped to this publisher and the supported 抖音喜欢 contract.
 function encode(doc) {
   if (
     !doc ||
@@ -45,7 +45,7 @@ function encode(doc) {
     ]) ||
     doc.id !== "song367.douyin" ||
     doc.publisher !== "Song367" ||
-    doc.name !== "抖音" ||
+    doc.name !== "抖音喜欢" ||
     doc.schema !== "yodx-source-v1" ||
     doc.bridge !== "douyin" ||
     doc.collection !== "liked-posts" ||
@@ -62,7 +62,7 @@ function encode(doc) {
     !validLabel(doc.description.zh, 160) ||
     !validLabel(doc.description.en, 256)
   ) {
-    throw Error("Unexpected 抖音 source manifest");
+    throw Error("Unexpected 抖音喜欢 source manifest");
   }
   return Buffer.from(JSON.stringify(doc), "utf8");
 }

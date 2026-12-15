@@ -9,7 +9,7 @@ const pin = fingerprint(keys.publicKey);
 const archive = build(source, keys.privateKey);
 const signed = JSON.parse(archive);
 
-test("package matches the checked-in 抖音 manifest and public key", () => {
+test("package matches the checked-in 抖音喜欢 manifest and public key", () => {
   assert.equal(check(archive, pin), source.version);
   assert.deepEqual(
     JSON.parse(Buffer.from(signed.payload, "base64url")),

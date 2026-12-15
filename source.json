@@ -1,12 +1,12 @@
 {
   "schema": "yodx-source-v1",
   "id": "song367.douyin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "Song367",
-  "name": "抖音",
+  "name": "抖音喜欢",
   "description": {
-    "zh": "在本机专用浏览器登录抖音，手动导入喜欢的短视频和图集。",
-    "en": "Sign in to Douyin in a dedicated local browser to manually import liked videos and photo posts."
+    "zh": "使用本机抖音登录，同步喜欢的短视频和图集。独立设置定时同步和新增内容分析。",
+    "en": "Sync liked Douyin videos and photo posts with a separate schedule and analysis preferences."
   },
   "bridge": "douyin",
   "collection": "liked-posts",
